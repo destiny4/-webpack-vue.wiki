@@ -1,3 +1,7 @@
+[TOC]
+
+
+
 # webpack到底是干什么的
 
 &emsp;&emsp;webpack其实就是一个打包工具。它可以将各种当下主流的sass，less，tsx,vue,jsx,json甚至png,svg等各种格式的文件转化为浏览器可以识别的html，css，js和图片资源文件。将他们按照各种依赖关系，整合在一起，输出到一个bundle文件中。
@@ -119,7 +123,7 @@ module.exports = {
     output: {
         filename: '[name].[hash].js',
         path: path.resolve(__dirname, 'dist'),
-        //  publicPath:'/' //这个路径会用于出口的html文件引入关联文件的路劲
+        //  publicPath:'/' //这个路径会用于出口的html文件引入关联文件的路径
     },
     optimization: {
         // 提取公用代码块，优化打包大小必备
@@ -348,4 +352,5 @@ console.log(
 <img src="https://github.com/destiny4/-webpack-vue/blob/master/images/webpack-teach/image14.png"/>
 </div>
 
-可以看出，print.js也已经输出到dist文件夹了。
+<p style='color:red'>可以看出，print.js也已经输出到dist文件夹了。<p>
+
