@@ -353,4 +353,12 @@ console.log(
 </div>
 
 <p style='color:red'>可以看出，print.js也已经输出到dist文件夹了。<p>
+# 插件解释
 
+> `clean-webpack-plugin`这个插件用来清除生成目录的缓存文件。
+>
+> `html-webpack-plugin`这个插件用来生成入口`html`文件，在这个html里面自动添加依赖。
+>
+> `Webpack-merge`这个是用来合并webpack配置文件的，为什么不适用`object.assign`呢？因为`object.assign`这个不能深拷贝。
+>
+> `Webpack.NameModulesPlugin`和`webpack.HotModuleReplacementPlugin`这两个插件一起使用于开发环境，修改保存代码之后自动刷新页面
